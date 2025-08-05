@@ -39,6 +39,7 @@ int main(void)
 		return img.err;
 	}
 
+	mpix_image_from_buf(&img, buf_out, sizeof(buf_out), APP_WIDTH, APP_HEIGHT, APP_FOURCC);
 	mpix_image_print_truecolor(&img);
 
 	return 0;
